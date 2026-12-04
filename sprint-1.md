@@ -63,6 +63,9 @@ Se verificó la instalación de make, rsync, curl, git y wget.
 
 ![Herramientas Ubuntu Server](img/s1_consola_herramientas.png)
 
+**Captura de las 5 herramientas (con --version):**
+![Herramientas con versión](img/s1_consola_herramientas_version.png)
+
 ---
 
 ## Entregable 3: Red
