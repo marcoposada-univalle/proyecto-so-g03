@@ -25,6 +25,9 @@ Nota: El instalador de Fedora creó automáticamente una partición de arranque 
 
 ![Particiones Fedora](img/s1_grafica_particiones.png)
 
+**Captura del editor de particiones:**
+![Editor de particiones](img/s1_grafica_editor_particiones.png)
+
 **Captura de navegadores y editores:**
 
 Se instalaron Chromium y Firefox (navegadores), junto con GNOME Text Editor y Gedit (editores).
