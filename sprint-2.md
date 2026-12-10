@@ -44,3 +44,63 @@ su - invitado && sudo whoami
 El grupo de administradores en Ubuntu es `sudo`. Se demostró que `marco` puede usar `sudo`, pero `invitado` no (error "no está en el archivo sudoers"). Se aplicó `chmod` (cambio de permisos a 640) y `chown` (cambio de dueño a root:proyecto).
 
 ![sudo y permisos](img/s2_sudo_chmod_chown.png)
+
+---
+
+## 3. Firewall (UFW)
+
+**Comandos usados:**
+```bash
+sudo ufw enable
+sudo ufw allow ssh
+sudo ufw default deny incoming
+sudo ufw status verbose
+python3 -m http.server 8080 &
+curl http://192.168.56.101:8080
+sudo ufw allow 8080
+```
+
+**Explicación:**
+Se activó el firewall (`ufw`) permitiendo solo SSH y denegando lo demás. Se levantó un servidor en el puerto 8080. Desde la VM gráfica, el primer `curl` falló (puerto bloqueado). Luego se abrió el puerto 8080 y el segundo `curl` respondió exitosamente.
+
+![Estado del Firewall](img/s2_firewall_estado.png)
+![Curl fallido](img/s2_firewall_curl_falla.png)
+![Curl exitoso](img/s2_firewall_curl_exito.png)
+
+---
+
+## 4. Llave SSH y actualización
+
+**Comandos usados:**
+```bash
+ssh-keygen -t ed25519
+ssh-copy-id marco@192.168.56.101
+ssh marco@192.168.56.101
+sudo apt update && sudo apt upgrade -y
+```
+
+**Explicación:**
+Se generó un par de llaves en `g03-grafica` y se copió la pública a `g03-consola`. Ahora el acceso por SSH es sin contraseña. Se actualizó todo el sistema operativo.
+
+![Ingreso por llave SSH](img/s2_llave_ssh.png)
+![Actualización del sistema](img/s2_actualizacion.png)
+
+---
+
+## 5. Script Gráfico (Fedora)
+
+**Explicación:**
+Se creó el script `organizar_descargas.sh` que organiza archivos por extensión usando una función, un `if`, un ciclo `for` y comentarios. Se configuró un lanzador `.desktop` para ejecutarlo desde el menú de aplicaciones de Fedora.
+
+**Código en el repositorio:** [organizar_descargas.sh](organizar_descargas.sh)
+
+**Captura del código:**
+![Código Script Gráfico](img/s2_script_grafico_codigo.png)
+
+**Captura del ícono en el menú:**
+![Ícono en el menú](img/s2_script_grafico_icono.png)
+
+**Captura de la ejecución:**
+![Ejecución del script](img/s2_script_grafico_ejecucion.png)
+
+---
