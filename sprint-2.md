@@ -92,7 +92,8 @@ Se generó un par de llaves en `g03-grafica` y se copió la pública a `g03-cons
 **Explicación:**
 Se creó el script `organizar_descargas.sh` que organiza archivos por extensión usando una función, un `if`, un ciclo `for` y comentarios. Se configuró un lanzador `.desktop` para ejecutarlo desde el menú de aplicaciones de Fedora.
 
-**Código en el repositorio:** [organizar_descargas.sh](organizar_descargas.sh)
+**Código en el repositorio:** [organizar_descargas.sh](scripts/organizar_descargas.sh)
+
 
 **Captura del código:**
 ![Código Script Gráfico](img/s2_script_grafico_codigo.png)
@@ -110,7 +111,7 @@ Se creó el script `organizar_descargas.sh` que organiza archivos por extensión
 **Explicación:**
 Se creó el script `backup_proyecto.sh` que realiza una copia de seguridad comprimida de `/srv/proyecto`. Incluye validaciones (si falta el argumento, si el directorio no existe) y devuelve códigos de salida distintos de cero (`exit 1`, `exit 2`, `exit 3`) si falla.
 
-**Código en el repositorio:** [backup_proyecto.sh](backup_proyecto.sh)
+**Código en el repositorio:** [backup_proyecto.sh](scripts/backup_proyecto.sh)
 
 **Captura del código:**
 
