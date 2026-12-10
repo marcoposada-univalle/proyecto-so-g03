@@ -141,3 +141,17 @@ Se demostraron los comandos `ps`, `top`, `pstree`, `pgrep`, `kill`, `pkill`, `ni
 
 ---
 
+## 8. Docker Engine
+
+**Explicación:**
+Se instaló Docker Engine usando la guía oficial para Ubuntu (`apt`). Se agregó al usuario `marco` al grupo `docker`, lo que permite ejecutar comandos sin `sudo`. **Nota:** Pertenecer a este grupo equivale a tener privilegios de root en el anfitrión, por lo que no debe considerarse una medida de seguridad.
+
+Se ejecutó `hello-world` exitosamente y se verificó la ruta de almacenamiento de Docker.
+
+**Captura de instalación y configuración:**
+
+![Instalación de Docker](img/s2_docker_instalacion.png)
+
+**Captura de `hello-world` sin sudo:**
+
+![Hello World Docker](img/s2_docker_hola_mundo.png)
