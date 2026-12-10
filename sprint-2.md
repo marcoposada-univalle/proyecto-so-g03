@@ -104,3 +104,40 @@ Se creó el script `organizar_descargas.sh` que organiza archivos por extensión
 ![Ejecución del script](img/s2_script_grafico_ejecucion.png)
 
 ---
+
+## 6. Script de Consola (Ubuntu)
+
+**Explicación:**
+Se creó el script `backup_proyecto.sh` que realiza una copia de seguridad comprimida de `/srv/proyecto`. Incluye validaciones (si falta el argumento, si el directorio no existe) y devuelve códigos de salida distintos de cero (`exit 1`, `exit 2`, `exit 3`) si falla.
+
+**Código en el repositorio:** [backup_proyecto.sh](backup_proyecto.sh)
+
+**Captura del código:**
+
+![Código Script Consola](img/s2_script_consola_codigo.png)
+
+**Caso que falla (sin argumento):**
+
+![Fallo del script](img/s2_script_consola_falla.png)
+
+**Caso que funciona:**
+![Éxito del script](img/s2_script_consola_exito.png)
+
+---
+
+## 7. Procesos
+
+**Explicación:**
+Se demostraron los comandos `ps`, `top`, `pstree`, `pgrep`, `kill`, `pkill`, `nice` y `renice`. Se leyeron datos de `/proc`. Se capturaron los 4 estados de los procesos: **R** (Running), **S** (Sleeping), **T** (Stopped) y **Z** (Zombie). El zombi se generó con el script `zombi.py`, donde el padre hace `fork()` pero nunca llama a `wait()`, dejando al hijo como `<defunct>`.
+
+**Código en el repositorio:** [zombi.py](zombi.py)
+
+**Captura de los estados (R, S, T, Z):**
+
+![Estados de procesos](img/s2_procesos_estados.png)
+
+**Captura de comandos (pstree, pgrep, renice, /proc):**
+![Comandos de procesos](img/s2_procesos_comandos.png)
+
+---
+
