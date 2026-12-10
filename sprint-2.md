@@ -155,3 +155,9 @@ Se ejecutó `hello-world` exitosamente y se verificó la ruta de almacenamiento 
 **Captura de `hello-world` sin sudo:**
 
 ![Hello World Docker](img/s2_docker_hola_mundo.png)
+
+---
+
+## Video del Sprint 2
+
+[Enlace al video en YouTube](AQUI_PEGAS_EL_ENLACE_DE_YOUTUBE)
