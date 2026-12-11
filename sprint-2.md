@@ -161,4 +161,4 @@ Se ejecutó `hello-world` exitosamente y se verificó la ruta de almacenamiento 
 
 ## Video del Sprint 2
 
-[Enlace al video en YouTube](AQUI_PEGAS_EL_ENLACE_DE_YOUTUBE)
+[Enlace al video en YouTube](https://youtu.be/TD9zVQssHDs)
