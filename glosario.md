@@ -34,7 +34,7 @@ Este glosario reúne los términos que aparecen en el proyecto final y que es ne
 
 **Docker Engine:** Motor de Docker. Se instala en `g03-consola` con la guía oficial de Ubuntu.
 
-**Docker Hub:** Registro público de imágenes Docker. Allí se publica la imagen propia del proyecto (`marco/g03-fedora:v1`).
+**Docker Hub:** Registro público de imágenes Docker. Allí se publica la imagen propia del proyecto (`marcoposadadocker/g03-fedora:v1`).
 
 **Dockerfile:** Archivo de texto con las instrucciones para construir una imagen Docker. En el proyecto, parte de la imagen base Fedora 45.
 
@@ -100,7 +100,7 @@ Este glosario reúne los términos que aparecen en el proyecto final y que es ne
 
 **Partición:** División del disco. En el proyecto: `/`, `swap`, `/home` (en ambas VMs) y `/var` (solo en la consola).
 
-**Pod:** Unidad mínima de Kubernetes. Contiene uno o más contenedores. El proyecto usa pods con la imagen `marco/g03-fedora:v1`.
+**Pod:** Unidad mínima de Kubernetes. Contiene uno o más contenedores. El proyecto usa pods con la imagen `marcoposadadocker/g03-fedora:v1`.
 
 ---
 
@@ -152,4 +152,4 @@ Este glosario reúne los términos que aparecen en el proyecto final y que es ne
 
 ## X
 
-**XFS:** Sistema de archivos usado por Red Hat, Rocky, AlmaLinux y Fedora Server. Solo se puede ampliar, no reducir.
+**XFS:** Sistema de archivos usado por Red Hat, Rocky, AlmaLinux y CentOS Stream. Solo se puede ampliar, no reducir.
