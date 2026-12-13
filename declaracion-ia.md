@@ -2,7 +2,7 @@
 
 De acuerdo con los lineamientos del proyecto, declaro el uso de herramientas de Inteligencia Artificial de la siguiente manera:
 
-*   **Herramientas utilizadas:** Modelos de lenguaje (DeepSeek, ChatGPT) para consultas técnicas.
+*   **Herramientas utilizadas:** Modelos de lenguaje (ChatGPT) para consultas técnicas.
 *   **Para qué se usó:** 
     *   Entender errores de sintaxis en la terminal (por ejemplo, al usar `newgrp` o al configurar el firewall).
     *   Aprender el significado de comandos específicos (como `kill -STOP` o `docker inspect`).
