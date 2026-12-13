@@ -33,6 +33,7 @@ Ejecuté un contenedor interactivo con la imagen creada. Demostré el uso de `do
 ![Run y ps](img/s3_contenedor_run_ps.png)
 
 **Captura de `exec` y `logs`:**
+
 ![Exec y logs](img/s3_contenedor_exec_logs.png)
 
 **Captura de `stop`, `rm` e `inspect`:**
@@ -45,12 +46,15 @@ Ejecuté un contenedor interactivo con la imagen creada. Demostré el uso de `do
 **Explicación:**
 Etiqueté la imagen con mi usuario (`marcoposadadocker/g03-fedora:v1`), la subí con `docker push` y luego la borré localmente con `docker rmi` y la volví a descargar con `docker pull` para demostrar que está pública en la nube. También escribí el README en la página de Docker Hub con la descripción del grupo, la base y las herramientas.
 
-**URL pública en Docker Hub:** [marcoposadadocker/g03-fedora](https://hub.docker.com/r/marcoposadadocker/g03-fedora)
+**URL pública en Docker Hub:**
+[marcoposadadocker/g03-fedora](https://hub.docker.com/r/marcoposadadocker/g03-fedora)
 
 **Captura del Push:**
+
 ![Docker Push](img/s3_docker_push.png)
 
 **Captura del Pull:**
+
 ![Docker Pull](img/s3_docker_pull.png)
 
 **Captura del README:**
@@ -63,15 +67,18 @@ Etiqueté la imagen con mi usuario (`marcoposadadocker/g03-fedora:v1`), la subí
 **Explicación:**
 Instalé Minikube y arranqué el clúster con `minikube start --driver=docker` usando el usuario normal. Creé un Deployment con 2 réplicas de mi imagen de Docker Hub usando el archivo `deployment.yaml` con `command: ["sleep", "infinity"]`. Entré a un pod con `exec`, verifiqué el usuario `proyecto` y escalé a 4 réplicas. Finalmente, borré un pod y observé cómo el **ReplicaSet** lo recreó automáticamente para mantener el número deseado de réplicas.
 
-**Código en el repositorio:** [deployment.yaml](deployment.yaml)
+**Código en el repositorio:**
+[deployment.yaml](deployment.yaml)
 
 **Captura de los nodos (`get nodes`):**
+
 ![Nodos K8s](img/s3_k8s_nodes.png)
 
 **Captura de los pods (`get pods -o wide`):**
 ![Pods K8s](img/s3_k8s_pods.png)
 
 **Captura de `exec` en el pod (git y whoami):**
+
 ![Exec K8s](img/s3_k8s_exec.png)
 
 **Captura de escalado y borrado (recreación por el ReplicaSet):**
