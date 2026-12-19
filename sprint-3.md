@@ -88,4 +88,4 @@ Instalé Minikube y arranqué el clúster con `minikube start --driver=docker` u
 
 ## Video del Sprint 3
 
-[Enlace al video en YouTube](AQUI_PEGAS_EL_ENLACE_DE_YOUTUBE)
+[Enlace al video en YouTube](https://youtu.be/b-UPwx5euh0)
